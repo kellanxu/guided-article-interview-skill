@@ -1,0 +1,4 @@
+interface:
+  display_name: "访谈式文章写作"
+  short_description: "把真实素材或手写版整理成有用户声音的文章"
+  default_prompt: "Use $guided-article-interview 帮我通过追问、整理、手写版底稿增强、外部素材拓展、金句候选和四层审稿，把粗糙想法、口述、截图或手动改写版写成一篇保留我自己声音的文章。"
